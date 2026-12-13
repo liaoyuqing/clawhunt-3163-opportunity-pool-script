@@ -1,0 +1,15 @@
+# command: python scripts/selfcheck.py
+# cwd: (repo root)
+# python: Python 3.11.9
+
+[OK]   AC1 segments=6 durations=140,141,141,130,123,128 range=120-240
+[OK]   RATE chars_per_second=3.99,3.98,3.96,3.97,3.98,3.99
+[OK]   RULE all 6 segments narrate: AI 输出进复核队列 / 不得直接对外发送
+[OK]   AC2 seg4 draft_queue_shots=4-04 confirm_send_shots=4-06 count=2
+[OK]   AC3 seg6 shot=6-03 contract=HT-YX-2026-1218-0031 amount=128,000.00 human_input=yes ai_no_amount=yes
+[OK]   AC4 demo opportunities=3 candidates=6 ids=OPP-260311-0086,OPP-260312-0094,OPP-260312-0107,C-01,C-02,C-03,C-04,C-05,C-06
+[OK]   AC4 candidate_counts_sum=6
+
+SCRIPT OK (segments=6 durations=140,141,141,130,123,128 ac2=2 ac3=1 demo=3/6)
+
+exit code: 0
